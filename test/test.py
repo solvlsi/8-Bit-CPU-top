@@ -34,7 +34,7 @@ def get_control_signal_array_gltest(dut):
     nCE = int(dut.user_project._id("\\cb.control_signals[9]", extended = False).value or (not dut.rst_n.value))
     nLmd = dut.user_project._id("\\cb.control_signals[10]", extended = False).value
     nLma = dut.user_project._id("\\cb.control_signals[11]", extended = False).value
-    Lp = dut.user_project._id("\\cb.control_signals[12]", extended = False).value
+    #Lp = dut.user_project._id("\\cb.control_signals[12]", extended = False).value
     #read_ui_in = dut.user_project._id("\\cb.read_ui_in", extended = False).value
     Ep = int(dut.user_project._id("\\cb.control_signals[13]", extended = False).value and dut.rst_n.value)
     Cp = dut.user_project._id("\\cb.control_signals[14]", extended = False).value
